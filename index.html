@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SB Share — Secure file sync and sharing</title>
+<meta name="description" content="SB Share syncs and shares files across your PCs and connects to your own Google Drive.">
+<style>
+  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f8fafc; --brand:#4f46e5; --card:#fff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+  header { background:var(--card); border-bottom:1px solid var(--line); }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  .nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px 16px; min-height:64px; padding:10px 0; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; text-decoration:none; color:var(--ink); white-space:nowrap; }
+  .logo { width:34px; height:34px; border-radius:9px; background:var(--brand); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:14px; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; }
+  nav a { color:var(--muted); text-decoration:none; font-size:15px; white-space:nowrap; }
+  nav a:hover { color:var(--brand); }
+  main { padding:44px 0 56px; }
+  h1 { font-size:34px; line-height:1.25; margin:0 0 10px; }
+  h2 { font-size:21px; margin:34px 0 10px; }
+  p, li { color:#1e293b; }
+  .lead { font-size:18px; color:var(--muted); margin:0 0 26px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 24px; margin:18px 0; }
+  .ar { direction:rtl; text-align:right; border-top:1px solid var(--line); margin-top:36px; padding-top:26px; }
+  footer { border-top:1px solid var(--line); padding:22px 0 34px; color:var(--muted); font-size:14px; }
+  footer a { color:var(--muted); }
+  a { color:var(--brand); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="logo">SB</span> SB Share</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Secure file sync and sharing across your PCs</h1>
+  <p class="lead">SB Share keeps your folders in sync between your computers and lets you share files through your own Google Drive account.</p>
+
+  <div class="card">
+    <h2>What SB Share does</h2>
+    <ul>
+      <li>Syncs folders between computers you own, on your local network.</li>
+      <li>Connects to your Google Drive so you can sync and share files from your own account.</li>
+      <li>Shares files and folders just with the people you choose.</li>
+      <li>Stores its account tokens only on your device, protected by Windows encryption.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>How SB Share uses Google Drive</h2>
+    <p>You sign in on Google's own page. SB Share asks for one permission only: <strong>drive.file</strong>. With this permission SB Share can see and manage only the files and folders that it creates, or that you open with it. It cannot read the rest of your Google Drive.</p>
+    <p>SB Share has no server of its own. Your tokens stay on your computer, and we never receive your files or your Google password.</p>
+    <p><a href="privacy.html">Read the Privacy Policy</a> · <a href="terms.html">Read the Terms of Service</a></p>
+  </div>
+
+  <div class="ar">
+    <h1>SB Share — مزامنة ومشاركة آمنة للملفات</h1>
+    <p>ينسخ SB Share مجلداتك بين أجهزتك، ويتيح مشاركة الملفات من خلال حساب Google Drive الخاص بك.</p>
+    <p><strong>صلاحية Google:</strong> يدخل المستخدم من صفحة Google نفسها. يطلب SB Share صلاحية واحدة فقط هي <code>drive.file</code>، أي أنه يرى ويدير فقط الملفات والمجلدات التي أنشأها أو التي تفتحها به. لا يقرأ بقية ملفات Drive.</p>
+    <p>لا يملك SB Share أي خادم. تبقى الرموز مشفّرة على جهازك، ولا نستلم ملفاتك ولا كلمة سر Google.</p>
+    <p><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a></p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    SB Share is an independent desktop application and is not affiliated with or endorsed by Google.
+    Google Drive is a trademark of Google LLC.
+    <br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="https://github.com/sb970170sb-tech/sbshare/issues">GitHub Issues (sb970170sb-tech/sbshare)</a>
+  </div>
+</footer>
+</body>
+</html>
